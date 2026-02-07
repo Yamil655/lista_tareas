@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shorcut icon" href="assets/favicom.png" type="image/png" />
+    <title>Lista Tarea</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="tarjeta-contenido">
+      <h1>Lista</h1>
+      <div class="creacion">
+        <input id="inputNombre" class="input-tarea" placeholder="Nueva tarea" />
+        <button class="boton-crear" onclick="crearTarea()">Crear</button>
+      </div>
+      <div class="lista-tarea">
+        <label class="check-tarea">
+          <input type="checkbox" />
+          <p class="nombre-tarea completado">hola</p>
+          <button class="boton-x">x</button>
+        </label>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
