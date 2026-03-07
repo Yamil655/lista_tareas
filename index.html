@@ -9,18 +9,12 @@
   </head>
   <body>
     <div class="tarjeta-contenido">
-      <h1>Lista</h1>
+      <h1>Lista <b>de Yamil</b></h1>
       <div class="creacion">
         <input id="inputNombre" class="input-tarea" placeholder="Nueva tarea" />
         <button class="boton-crear" onclick="crearTarea()">Crear</button>
       </div>
-      <div class="lista-tarea">
-        <label class="check-tarea">
-          <input type="checkbox" />
-          <p class="nombre-tarea completado">hola</p>
-          <button class="boton-x">x</button>
-        </label>
-      </div>
+      <div id="lista-tarea" class="lista-tarea"></div>
     </div>
 
     <script src="script.js"></script>
